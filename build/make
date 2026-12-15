@@ -1,0 +1,7 @@
+#!/bin/bash
+
+PROJECT="sgss"
+SRC="../src/"
+INCLUDE="../include/"
+
+g++ ${SRC}*.cpp glad.o -I"${INCLUDE}" -O2 -o "${PROJECT}" -lglfw
